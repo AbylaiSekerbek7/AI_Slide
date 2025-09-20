@@ -1,0 +1,12 @@
+python-telegram-bot==20.3
+aiohttp
+python-dotenv
+httpx
+yt-dlp
+moviepy
+transformers
+torch
+sentencepiece
+langdetect
+fastapi
+uvicorn
